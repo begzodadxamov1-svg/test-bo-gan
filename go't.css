@@ -1,0 +1,128 @@
+.h1{
+    background-color: lightblue;
+    border-radius: 15px;
+    border: 2px solid red;
+    text-align: center;
+}
+
+.h2{
+    color: red;
+}
+
+.h3{
+    color: green;
+}
+
+.h4{
+    color: green;
+    background-color: yellow;
+    text-align: center;
+}
+
+.h5{
+    width: 550px;
+    text-align: center;
+}
+
+.h6{
+    width: 550px;
+    text-align: center;
+}
+
+.h7{
+    background-color: yellow;
+    color: green;
+    text-align: center;
+}
+
+.h8{
+    color: green;
+}
+
+.h9{
+    width: 1000px;
+}
+
+div{
+    text-align: center;
+}
+
+.bro{
+    width: 1000px;
+    height: 40px;
+}
+
+.h10{
+    color: green;
+}
+
+.h11{
+    width: 2px;
+    height: 5px;
+}
+
+.h12{
+    background-color: cornflowerblue;
+    width: 250px;
+    color: white;
+}
+
+.h13{
+    color: green;
+    background-color: yellow;
+    text-align: center;
+}
+
+tbody,
+tr,
+td{
+    border: 2px solid ;
+    border-collapse: collapse;
+}
+
+.h20{
+    background-color: green;
+    color: white;
+    width: 100px;
+    text-align: center;
+
+}
+
+.h21{
+    background-color: blue;
+    color: white;
+    width: 500px;
+    text-align: center;
+}
+
+.h22{
+    background-color: red;
+    color: white;
+    width: 100px;
+    text-align: center;
+}
+
+.h23{
+    background-color: black;
+    color: white;
+    width: 500px;
+    text-align: center;
+}
+
+.h24{
+    background-color: red;
+    color: white;
+    width: 100px;
+    text-align: center;
+}
+
+.h44{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+table{
+    border-collapse: collapse;
+}
+
